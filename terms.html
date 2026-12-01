@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Terms of Use — Ledger</title>
   <meta name="description" content="Terms of Use for Ledger, a workout tracker for iPhone and the web: who runs it, not medical advice, no warranty, and accessibility." />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="noindex" />
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0a0a0f" media="(prefers-color-scheme: dark)" />
@@ -15,14 +15,15 @@
        privacy.html's, so the two read as one set of documents.
 
        Published through the ci.yml deploy allowlist next to privacy.html, and like it not
-       precached in sw.js: it is not app shell. Linked from privacy.html's footer, from web
-       Settings > About, and from index.html's <noscript>.
+       precached in sw.js: it is not app shell. Kept, with noindex, only for old App Store
+       builds that link to it; nothing in the current apps or site links to it, since the
+       Terms now live in the apps. Delete it once an App Store build with in-app Terms is live.
 
        Written in plain language by the maker and not reviewed by a lawyer. Keep it short;
        anything about data belongs in privacy.html, which this page points to. -->
   <style>
-    /* The same block, byte for byte, in privacy.html, terms.html and support.html, so the
-       three read as one set. Change it in all three or in none. */
+    /* The same block, byte for byte, in each legal page and the site's landing page, so
+       they read as one set. Change it in all of them or in none. */
     :root {
       color-scheme: light dark;
       --bg: #ffffff;
@@ -296,6 +297,7 @@
 </header>
 <div class="layout">
 <main>
+  <p><strong>This page shows a previous version (Version 1). The current Terms of Use are in the Ledger app.</strong></p>
   <h1>Terms of Use</h1>
   <p class="lede">Ledger — a workout tracker for iPhone and the web.</p>
   <p class="updated"><strong>Effective: 29 October 2026</strong></p>
@@ -388,7 +390,7 @@
       Questions about these terms:
       <a href="mailto:support@nusayb.me">support@nusayb.me</a>.
     </p>
-    <p><a href="privacy.html">Privacy Policy</a> · <a href="./">Open the web app</a></p>
+    <p><a href="privacy.html">Privacy Policy</a> · <a href="./">Lifting Ledger</a></p>
   </footer>
 </main>
 </div>

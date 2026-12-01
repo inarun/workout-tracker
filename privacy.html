@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy policy — Ledger</title>
   <meta name="description" content="Privacy policy for Ledger, a workout tracker for iPhone and the web: what is collected, why, who holds it, how long it is kept, and how to delete it." />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="noindex" />
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0a0a0f" media="(prefers-color-scheme: dark)" />
@@ -30,8 +30,8 @@
        handled and whether other parties collect data through the app; the CCPA adds the
        California residents section. Keep those too. -->
   <style>
-    /* The same block, byte for byte, in privacy.html, terms.html and support.html, so the
-       three read as one set. Change it in all three or in none. */
+    /* The same block, byte for byte, in each legal page and the site's landing page, so
+       they read as one set. Change it in all of them or in none. */
     :root {
       color-scheme: light dark;
       --bg: #ffffff;
@@ -298,7 +298,6 @@
     <a class="brand" href="./"><img src="icon-192.png" alt="" width="32" height="32" />Lifting Ledger</a>
     <nav class="site-nav" aria-label="Site">
       <a href="privacy.html" aria-current="page">Privacy</a>
-      <a href="terms.html">Terms</a>
       <a href="support.html">Support</a>
     </nav>
   </div>
@@ -329,7 +328,7 @@
 <main>
   <h1>Privacy policy</h1>
   <p class="lede">Ledger — a workout tracker for iPhone and the web.</p>
-  <p class="updated"><strong>Effective 31 October 2026</strong> (last updated 31 October 2026)</p>
+  <p class="updated"><strong>Effective 17 November 2026</strong> (last updated 30 November 2026)</p>
 
   <details class="toc-inline">
     <summary>On this page</summary>
@@ -357,7 +356,7 @@
   <p>
     This policy covers the Ledger iPhone app and the Ledger web app. Each app also has a
     short version in Settings. If they ever disagree, email the address below and this page
-    will be corrected. Using Ledger is also covered by its <a href="terms.html">Terms of Use</a>.
+    will be corrected. Ledger's Terms of Use, which you accept in the iPhone app, also apply.
   </p>
 
   <section id="in-short">
@@ -367,11 +366,13 @@
       No ads, no tracking, and no analytics or crash-reporting code. Your data is never sold.
     </li>
     <li>Without an account, Ledger sends your log to no server, except to the web app's Google Drive backup script, if you set one up.</li>
-    <li>With an account, your log is synced through Google Firebase, and only for you.</li>
+    <li>With an account, your log is synced through Google Firebase, for you (see What it is for).</li>
     <li>
       What Ledger reads from Apple Health (your heart rate and energy burned during a workout
-      it records) stays on your iPhone and Apple Watch. It is never uploaded or used for
-      advertising.
+      it records, and, with Estimate Calories on, the heart rate Health holds for the workouts
+      it saves, the times of workouts other apps saved and, with their own switches on, your body weight, resting heart rate, cardio
+      fitness and date of birth) stays on your iPhone and Apple Watch. It is never uploaded or
+      used for advertising.
     </li>
     <li>
       The Apple Intelligence, voice and photo features run on your iPhone.
@@ -436,29 +437,59 @@
     details. Exercise photos, the workout you haven't saved yet, and anything Ledger reads
     from Apple Health are never uploaded. Signing out stops syncing.
   </p>
+  <p>
+    Nothing else is stored: no contacts and no device identifiers. Routes you track and places
+    you save are never stored in the cloud (see Location, under On iPhone).
+  </p>
   </section>
 
   <section id="on-iphone">
   <h2>On iPhone</h2>
   <p>
     These features work only when you use them. iOS asks your permission before Ledger can use
-    Health, the camera or the microphone.
+    Health, your location, the camera or the microphone.
   </p>
   <ul>
     <li>
       <strong>Apple Health.</strong> If you turn it on in Settings &gt; Apple Health, Ledger
       saves your workouts and body weight to Health, a lift as strength training and an activity as
-      its own type, such as running or yoga. With Record Heart Rate on, it also records
+      its own type, such as running or yoga. A run, walk or ride you track also gets its
+      distance and its route. With Record Heart Rate on, it also records
       a workout with Health, saving the energy burned and reading your heart rate during it.
       With the Apple Watch app, if you allow Health access on the watch, the watch records each
       new workout it shows, with the heart rate and energy burned from its sensors, and saves it
       to Health when you finish on your iPhone. The workout passes between your iPhone and your
-      watch directly, not through a server. It reads back only its own entries and the heart
-      rate of the workouts it recorded, to show them in the app, and, with Use Sleep in Plans
+      watch directly, not through a server. With Estimate Calories on, the workouts Ledger
+      saves also get an estimate of the active energy burned, worked out on your iPhone from
+      your sets, their timing and your body weight. It is added only when Health holds heart
+      rate from a watch or sensor for that workout, and Ledger reads that heart rate, for the
+      workout's times only, to check the figure and adjust it a little. It is not added when
+      another app has already saved a workout for that time, and Ledger reads other apps'
+      workouts only to tell. With their own
+      switches on, it also reads your body weight from Health, when you haven't logged one,
+      and your resting heart rate, cardio fitness and date of birth. It reads back only its own
+      entries, the heart rate of the workouts it recorded and what is named above, to show
+      them in the app and to work out the estimate, and, with Use Sleep in Plans
       on, last night's sleep. What Ledger reads from Health
       stays on your iPhone and Apple Watch: it is not saved in Ledger's own files, is never
       uploaded, and is never used for advertising, marketing or data mining. Ledger never
-      writes false data to Health.
+      writes false data to Health. The calorie figure is an estimate, and Ledger labels it as
+      one in the app and marks it as an estimate in the data it saves to Health.
+    </li>
+    <li>
+      <strong>Location.</strong> Only if you use it: iOS asks first, and Ledger asks
+      for access while using the app, never always. When you track a run, walk or ride, Ledger
+      follows your location while that interval runs and is not paused, also with the screen
+      locked (iOS shows that location is in use), to measure the distance and draw the route. With saved
+      places (Settings &gt; Training &gt; Places), it checks where you are once when Start or
+      Ask Ledger opens, to put that place's templates first. Routes and places stay on your
+      iPhone: they are not synced, not in Ledger's export and never sent to Ledger's servers,
+      and a place's name is never given to Apple Intelligence. They are included in your
+      iPhone's own backup, a tracked run's distance and route are saved to Apple Health when
+      you have turned that on, and maps are drawn by Apple Maps, so Apple receives the area
+      being viewed, under Apple's privacy policy. A route is deleted when its workout is
+      deleted for good, and places stay until you delete them; signing out and removing your
+      iPhone's data deletes them all.
     </li>
     <li>
       <strong>Camera and photos.</strong> Used to take exercise reference photos, which stay
@@ -477,8 +508,16 @@
       on-device model. Ask Ledger reads what you
       type, then plans the workout or answers the question from your own log on your iPhone. Your questions, the workout details they use
       (including heart rate), and the answers stay on your iPhone. Ask can search your own
-      notes, on your iPhone. What you say hurts stays on your iPhone so plans spare it for 3
-      days, and is removed the next time you open Ledger after that. With Use Sleep in Plans on, Ledger reads last night's
+      notes, on your iPhone. Ledger keeps a short list on your iPhone, shown in Settings &gt;
+      Apple Intelligence Features &gt; What Ledger Remembers: what you say hurts stays on your
+      iPhone so plans spare it for 3 days, and what you say about your equipment, your usual
+      time, or what to spare or never include is kept for 90 days unless a plan uses it again
+      (at most 12 items, which you can remove or clear there; not synced, not in device
+      backups, and cleared if you sign out and remove your iPhone's data). So that a summary or
+      answer shows at once next time, Ledger also keeps the last 200 wordings and 50 answers
+      with the workout details they used on your iPhone only (not synced, not in device
+      backups, and deleted when you turn Apple Intelligence Features off or sign out and remove
+      your iPhone's data). With Use Sleep in Plans on, Ledger reads last night's
       sleep from Health on your iPhone, only to make a plan lighter, and does not keep it. With
       the Apple Watch app, what you say or scribble on the watch goes to your iPhone to be read.
       <br />
@@ -490,10 +529,13 @@
       when it was last done, are indexed on your iPhone so Spotlight and Siri can find them.
       Siri answers questions about your training only once your iPhone is unlocked, and says
       the answer aloud; Ask
-      Ledger words it with Apple's on-device model, on your iPhone. Widgets and the Lock
+      Ledger words it with Apple's on-device model, on your iPhone. Log a Set works from the
+      Lock Screen and says the set it logs. Widgets and the Lock
       Screen show your recent training and, during a recorded workout, your heart rate. The
       workout's Live Activity, heart rate included, also shows in your Apple Watch's Smart
-      Stack and, while your iPhone is connected to a car, on the CarPlay Dashboard. Rest
+      Stack and, while your iPhone is connected to a car, on the CarPlay Dashboard. A workout
+      started by a Shortcuts automation shows its Live Activity the same way (or, if iOS will
+      not start one and you allow notifications, a notification with the workout's name). Rest
       timer alerts are local notifications, on your iPhone and, if you allow them there, on
       your watch; Rest Alarm, if you turn it on, sets an alarm on your iPhone for the end of
       each rest. Ledger sends none of this to a server. Siri itself is Apple's, and Apple's
@@ -511,7 +553,8 @@
   <p>
     Only to run the features above: keeping your log on your devices and restoring it if you
     lose one. Your data is not used to profile you, not used for advertising, and not sold or
-    shared for any other purpose.
+    shared for any other purpose, except where the law requires it, such as a valid court
+    order. If that happens, Ledger will try to tell you first where the law allows.
   </p>
   </section>
 
@@ -519,13 +562,14 @@
   <h2>Where it is kept</h2>
   <p>
     Your synced data is stored with Google Firebase (Authentication and Cloud Firestore), in a
-    project owned by the developer. Google processes it only on Ledger's behalf, under
+    project owned by the developer. Google processes it on Ledger's behalf under
     <a href="https://firebase.google.com/terms/data-processing-terms">Firebase's data
-    processing terms</a>, and gives it the same or equal protection as this policy. Its
+    processing terms</a>, which require Google to protect it to the same or an equal
+    standard as this policy. Its
     servers are global, so your data may be stored outside your country, including in the
     United States. Server rules let only your own signed-in, verified account read or write
     your records. The developer can reach the project through Google's console to run the
-    service, and for nothing else.
+    service, and otherwise only where the law requires it (see What it is for).
   </p>
   <p>
     Apple and Google see that you used their sign-in with Ledger, but not your training.
@@ -560,7 +604,8 @@
     </li>
     <li>
       <strong>Apple</strong> runs the App Store, TestFlight, and the iPhone features Ledger
-      uses, such as Siri and Health.
+      uses, such as Siri, Health and Apple Maps (which draws a route's map and receives the
+      area being viewed, not your workout).
     </li>
   </ul>
   <p>
@@ -573,7 +618,9 @@
   <section id="how-long-it-is-kept">
   <h2>How long it is kept</h2>
   <p>
-    Cloud records are kept until you delete them or your account. A deleted workout is kept
+    Cloud records are kept until you delete them or your account, or until your account or
+    the cloud service is ended under the Terms of Use, when they are deleted in the same way.
+    A deleted workout is kept
     for at least 7 days so you can restore it (Recently Deleted on iPhone, Deleted workouts
     on the web). After that, Ledger removes it for good the next time it opens, and from the
     cloud when a signed-in device next syncs. When a record is deleted for good, a small
@@ -608,7 +655,7 @@
     </li>
     <li>
       To withdraw permission, sign out, turn features off in Ledger's Settings, or change
-      Health, Camera and Microphone access in iPhone Settings.
+      Health, Location, Camera and Microphone access in iPhone Settings.
     </li>
     <li>
       If you can't reach the button, email
@@ -672,13 +719,13 @@
   <section id="children">
   <h2>Children</h2>
   <p>
-    Ledger is not directed at children, and accounts are not knowingly created for anyone
-    under 16. The iPhone app asks you once to confirm that you are at least 16; it doesn't ask
-    for a date of birth, check the answer or keep an age. The web app does not ask anyone's
-    age. If you believe a child has made an account, email the address above and it will be
-    deleted. Anyone under 18 can remove what they have logged, or their account, at any
-    time: delete workouts in History, delete the account in Settings, or email the address
-    above and it will be done for them.
+    Ledger is not directed at children. You must be at least 13 to create an account, and
+    accounts are not knowingly created for anyone under 13. Ledger doesn't ask for a date of
+    birth or keep an age; the optional Use Health Details switch reads one from Apple Health on
+    your iPhone only to work out the calorie estimate, and does not store or send it. If you believe a child under 13 has made an
+    account, email the address above and it will be deleted. Anyone under 18 can remove what
+    they have logged, or their account, at any time: delete workouts in History, delete the
+    account in Settings, or email the address above and it will be done for them.
   </p>
   </section>
 
@@ -704,7 +751,7 @@
       Questions, corrections, or a deletion request:
       <a href="mailto:support@nusayb.me">support@nusayb.me</a>.
     </p>
-    <p><a href="terms.html">Terms of Use</a> · <a href="./">Open the web app</a></p>
+    <p>Terms of Use (in the app) · <a href="./">Lifting Ledger</a></p>
   </footer>
 </main>
 </div>

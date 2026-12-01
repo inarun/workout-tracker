@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Support | Ledger</title>
   <meta name="description" content="Help and contact for Ledger (Lifting Ledger on the App Store), a workout log for iPhone and Apple Watch." />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="noindex" />
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0a0a0f" media="(prefers-color-scheme: dark)" />
@@ -14,8 +14,8 @@
        anything, and inline styling. This is the Support URL given to App Store Connect; keep
        it in the ci.yml deploy allowlist or the URL 404s. -->
   <style>
-    /* The same block, byte for byte, in privacy.html, terms.html and support.html, so the
-       three read as one set. Change it in all three or in none. */
+    /* The same block, byte for byte, in each legal page and the site's landing page, so
+       they read as one set. Change it in all of them or in none. */
     :root {
       color-scheme: light dark;
       --bg: #ffffff;
@@ -282,7 +282,6 @@
     <a class="brand" href="./"><img src="icon-192.png" alt="" width="32" height="32" />Lifting Ledger</a>
     <nav class="site-nav" aria-label="Site">
       <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
       <a href="support.html" aria-current="page">Support</a>
     </nav>
   </div>
@@ -341,7 +340,7 @@
   </ul>
 
   <h2>Privacy and terms</h2>
-  <p><a href="privacy.html">Privacy policy</a> and <a href="terms.html">terms of use</a>.</p>
+  <p><a href="privacy.html">Privacy policy</a>. Terms of Use (in the iPhone app): Settings › About and Help.</p>
 
   <p>Ledger is a training log, not medical advice.</p>
 </main>
