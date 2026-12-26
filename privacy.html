@@ -328,7 +328,7 @@
 <main>
   <h1>Privacy policy</h1>
   <p class="lede">Ledger — a workout tracker for iPhone and the web.</p>
-  <p class="updated"><strong>Effective 17 November 2026</strong> (last updated 22 December 2026)</p>
+  <p class="updated"><strong>Effective 17 November 2026</strong> (last updated 25 December 2026)</p>
 
   <details class="toc-inline">
     <summary>On this page</summary>
@@ -371,8 +371,13 @@
       What Ledger reads from Apple Health (your heart rate and energy burned during a workout
       it records, and, with Estimate Calories on, the heart rate Health holds for the workouts
       it saves, the times of workouts other apps saved and, with their own switches on, your body weight, resting heart rate, cardio
-      fitness and date of birth) stays on your iPhone and Apple Watch. It is never uploaded or
-      used for advertising.
+      fitness and date of birth, and, with Daily Activity on, your steps, active energy, distance,
+      water, sleep and resting heart rate) stays on your iPhone and Apple Watch. It is never
+      uploaded or used for advertising.
+    </li>
+    <li>
+      Food you log stays on your iPhone and in the backups you make. Scanning a barcode asks Open
+      Food Facts about that number and says nothing about you.
     </li>
     <li>
       The Apple Intelligence, voice and photo features run on your iPhone, unless you turn on
@@ -436,7 +441,7 @@
     also save them to Apple Health, and with an account they sync like the rest of it. To
     sign you in, the sign-in service also processes your IP address and device or browser
     details. Exercise photos, the workout you haven't saved yet, and anything Ledger reads
-    from Apple Health are never uploaded. Signing out stops syncing.
+    from Apple Health are never uploaded, and neither is your food log. Signing out stops syncing.
   </p>
   <p>
     Nothing else is stored: no contacts and no device identifiers. Routes you track and places
@@ -471,11 +476,27 @@
       and your resting heart rate, cardio fitness and date of birth. It reads back only its own
       entries, the heart rate of the workouts it recorded and what is named above, to show
       them in the app and to work out the estimate, and, with Use Sleep in Plans
-      on, last night's sleep. What Ledger reads from Health
+      on, last night's sleep. With Daily Activity on (Settings &gt; Daily Activity), it reads your
+      steps, active energy, walking and running distance, water, sleep and resting heart rate to
+      show them in the app and in your reviews, and water you add in Ledger is saved to Health. With
+      Save Food to Health on, so is the food you log. What Ledger reads from Health
       stays on your iPhone and Apple Watch: it is not saved in Ledger's own files, is never
       uploaded, and is never used for advertising, marketing or data mining. Ledger never
       writes false data to Health. The calorie figure is an estimate, and Ledger labels it as
       one in the app and marks it as an estimate in the data it saves to Health.
+    </li>
+    <li>
+      <strong>Food and calories.</strong> The food you log, your own foods and meals, and what a
+      daily target is worked out from (sex, birth year, height, activity, your goal
+      and, if you say so, that you are pregnant or breastfeeding) stay on your iPhone. They are
+      not synced, even with an account. They are in the backup files you make in Ledger and in
+      your iPhone's own backup, and are deleted when you erase the food log in Settings or sign
+      out and remove your iPhone's data. The body weight a target uses comes from your body
+      weight log, which syncs with an account like the rest of your log. When you scan or type
+      a barcode, Ledger sends that
+      number to Open Food Facts to look the product up, and nothing about you; the product found
+      is kept on your iPhone. With Save Food to Health on, the calories and nutrients you log are
+      saved to Apple Health; Ledger does not read food from Health.
     </li>
     <li>
       <strong>Location.</strong> Only if you use it: iOS asks first, and Ledger asks
@@ -494,7 +515,7 @@
     </li>
     <li>
       <strong>Camera and photos.</strong> Used to take exercise reference photos, which stay
-      on your iPhone. Log from a Photo reads a written workout or a screenshot, and Machine Is
+      on your iPhone, and to scan a food's barcode, which keeps no picture. Log from a Photo reads a written workout or a screenshot, and Machine Is
       This? reads a photo of a gym machine, both on your iPhone. You take these photos or choose
       them from your library, and they are not kept.
     </li>
@@ -535,8 +556,8 @@
       of what you type for that request, which it shows you first; names you made up, cut down
       to training words the same way; your training goal, weekly target and the muscles you want
       to train most; and, for a program, your experience, days, time and equipment. It does not
-      send your notes, what you told Ledger hurts, heart rate, sleep, body weight, photos, voice,
-      places, name, email address or account. If Ledger finds words about pain, injury or health
+      send your notes, what you told Ledger hurts, heart rate, sleep, daily activity, food, body
+      weight, photos, voice, places, name, email address or account. If Ledger finds words about pain, injury or health
       in what you type, it does not send the request, but it can miss some, so check the text it
       shows. Apple says Private Cloud Compute uses this data only for your request, does not
       store it and does not make it available to Apple. Ledger keeps no copy on any server. Apple
@@ -621,6 +642,10 @@
     <li>
       <strong>Google Drive</strong>, only if you set up the web app's backup script, keeps that
       backup in your own Google account.
+    </li>
+    <li>
+      <strong>Open Food Facts</strong>, a non-profit food database, is asked about a barcode when
+      you scan or type one. It gets the number, not your name, account or log.
     </li>
     <li>
       <strong>Apple</strong> runs the App Store, TestFlight, and the iPhone features Ledger
@@ -741,7 +766,9 @@
   <p>
     Ledger is not directed at children. You must be at least 13 to create an account, and
     accounts are not knowingly created for anyone under 13. Ledger doesn't ask for a date of
-    birth or keep an age; the optional Use Health Details switch reads one from Apple Health on
+    birth. It asks for a birth year only if you set a daily calorie target, keeps it on your
+    iPhone and in the backups you make, and sets no calorie target for anyone who may be under 18.
+    The optional Use Health Details switch reads a date of birth from Apple Health on
     your iPhone only to work out the calorie estimate, and does not store or send it. If you believe a child under 13 has made an
     account, email the address above and it will be deleted. Anyone under 18 can remove what
     they have logged, or their account, at any time: delete workouts in History, delete the
