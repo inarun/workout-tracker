@@ -371,19 +371,26 @@
       What Ledger reads from Apple Health (your heart rate and energy burned during a workout
       it records, and, with Estimate Calories on, the heart rate Health holds for the workouts
       it saves, the times of workouts other apps saved and, with their own switches on, your body weight, resting heart rate, cardio
-      fitness and date of birth, and, with Daily Activity on, your steps, active energy, distance,
-      water, sleep and resting heart rate) stays on your iPhone and Apple Watch. It is never
-      uploaded or used for advertising.
+      fitness and date of birth, with Daily Activity on, your steps, active energy, distance,
+      water, sleep and resting heart rate, and, with Sleep, Heart or Body on in the health log,
+      sleep stages, resting and walking heart rate, heart rate variability, breathing rate, blood
+      oxygen, cardio fitness, blood pressure, body weight and body fat) stays on your iPhone and
+      Apple Watch. It is never uploaded or used for advertising.
     </li>
     <li>
       Food you log stays on your iPhone and in the backups you make. Scanning a barcode asks Open
       Food Facts about that number and says nothing about you.
     </li>
     <li>
+      The health log (measurements, progress photos, blood pressure, habits, medication,
+      check-ins and cycle days) is off until you turn it on and stays on your iPhone. It is never
+      synced.
+    </li>
+    <li>
       The Apple Intelligence, voice and photo features run on your iPhone, unless you turn on
       the optional Private Cloud Compute.
     </li>
-    <li>Ledger is a training log, not medical advice.</li>
+    <li>Ledger is a training and health log, not medical advice.</li>
   </ul>
   </section>
 
@@ -441,7 +448,7 @@
     also save them to Apple Health, and with an account they sync like the rest of it. To
     sign you in, the sign-in service also processes your IP address and device or browser
     details. Exercise photos, the workout you haven't saved yet, and anything Ledger reads
-    from Apple Health are never uploaded, and neither is your food log. Signing out stops syncing.
+    from Apple Health are never uploaded, and neither are your food log and your health log. Signing out stops syncing.
   </p>
   <p>
     Nothing else is stored: no contacts and no device identifiers. Routes you track and places
@@ -475,8 +482,9 @@
       switches on, it also reads your body weight from Health, when you haven't logged one,
       and your resting heart rate, cardio fitness and date of birth. It reads back only its own
       entries, the heart rate of the workouts it recorded and what is named above, to show
-      them in the app and to work out the estimate, and, with Use Sleep in Plans
-      on, last night's sleep. With Daily Activity on (Settings &gt; Daily Activity), it reads your
+      them in the app and to work out the estimate, with Use Sleep in Plans
+      on, last night's sleep, and, with parts of the health log on, what is named under
+      Health log. With Daily Activity on (Settings &gt; Daily Activity), it reads your
       steps, active energy, walking and running distance, water, sleep and resting heart rate to
       show them in the app and in your reviews, and water you add in Ledger is saved to Health. With
       Save Food to Health on, so is the food you log. What Ledger reads from Health
@@ -486,7 +494,7 @@
       one in the app and marks it as an estimate in the data it saves to Health.
     </li>
     <li>
-      <strong>Food and calories.</strong> The food you log, your own foods and meals, and what a
+      <strong>Food and calories.</strong> The food you log, your own foods, meals and recipes, and what a
       daily target is worked out from (sex, birth year, height, activity, your goal
       and, if you say so, that you are pregnant or breastfeeding) stay on your iPhone. They are
       not synced, even with an account. They are in the backup files you make in Ledger and in
@@ -497,6 +505,26 @@
       number to Open Food Facts to look the product up, and nothing about you; the product found
       is kept on your iPhone. With Save Food to Health on, the calories and nutrients you log are
       saved to Apple Health; Ledger does not read food from Health.
+    </li>
+    <li>
+      <strong>Health log.</strong> Every part of it is off until you turn it on. Your
+      measurements, body weight goal, progress photos, blood pressure, habits, medication and the
+      doses you mark, check-ins with their notes, breathing sessions and cycle days are kept on
+      your iPhone only. They are not synced, even with an account, and are never given to Apple
+      Intelligence, Private Cloud Compute, Siri, Spotlight or the widgets. They are in your
+      iPhone's own backup, and in a backup file you make in Ledger only when you choose to include
+      them; progress photos are never in that file. With Sleep, Heart or Body on, and only when
+      you also let it read Apple Health there, Ledger reads sleep stages, resting and walking
+      heart rate, heart rate variability, breathing rate, blood oxygen, cardio fitness, blood
+      pressure, body weight and body fat to show them to you. They are not stored in the log or
+      sent anywhere. Today's advice on what to train is worked out on your iPhone and only
+      suggests. Beside your log and plan it uses last night's sleep (with Sleep or Use Sleep in
+      Plans on), your resting heart rate and heart rate variability (with Heart on), today's
+      check-in, and your weight trend beside your food target. It keeps nothing it reads from
+      Apple Health for this, and sends nothing. Habit and
+      medication reminders are notifications made on your iPhone. A habit's name appears in its
+      reminder; a medication's name appears only if you turn that on. Erase Health Log in Settings &gt; Health Log deletes all of it, and so does signing
+      out and removing your iPhone's data.
     </li>
     <li>
       <strong>Location.</strong> Only if you use it: iOS asks first, and Ledger asks
@@ -514,8 +542,8 @@
       iPhone's data deletes them all.
     </li>
     <li>
-      <strong>Camera and photos.</strong> Used to take exercise reference photos, which stay
-      on your iPhone, and to scan a food's barcode, which keeps no picture. Log from a Photo reads a written workout or a screenshot, and Machine Is
+      <strong>Camera and photos.</strong> Used to take exercise reference photos and progress photos,
+      which stay on your iPhone, and to scan a food's barcode, which keeps no picture. Log from a Photo reads a written workout or a screenshot, and Machine Is
       This? reads a photo of a gym machine, both on your iPhone. You take these photos or choose
       them from your library, and they are not kept.
     </li>
@@ -545,7 +573,8 @@
       with the workout details they used on your iPhone only (not synced, not in device
       backups, and deleted when you turn Apple Intelligence Features off or sign out and remove
       your iPhone's data). With Use Sleep in Plans on, Ledger reads last night's
-      sleep from Health on your iPhone, only to make a plan lighter, and does not keep it. With
+      sleep from Health on your iPhone, only to make a plan or today's advice lighter, and does
+      not keep it. With
       the Apple Watch app, what you say or scribble on the watch goes to your iPhone to be read.
       <br />
       <strong>Private Cloud Compute</strong> is optional and off unless you turn it on in
@@ -556,8 +585,8 @@
       of what you type for that request, which it shows you first; names you made up, cut down
       to training words the same way; your training goal, weekly target and the muscles you want
       to train most; and, for a program, your experience, days, time and equipment. It does not
-      send your notes, what you told Ledger hurts, heart rate, sleep, daily activity, food, body
-      weight, photos, voice, places, name, email address or account. If Ledger finds words about pain, injury or health
+      send your notes, what you told Ledger hurts, heart rate, sleep, daily activity, food,
+      your health log, body weight, photos, voice, places, name, email address or account. If Ledger finds words about pain, injury or health
       in what you type, it does not send the request, but it can miss some, so check the text it
       shows. Apple says Private Cloud Compute uses this data only for your request, does not
       store it and does not make it available to Apple. Ledger keeps no copy on any server. Apple
@@ -779,8 +808,11 @@
   <section id="not-medical-advice">
   <h2>Not medical advice</h2>
   <p>
-    Ledger is a training log, not medical advice. Check with a doctor or other qualified
-    professional before starting a new program, and stop if something hurts.
+    Ledger is a training and health log, not medical advice, and it does not diagnose or treat
+    anything. Its health figures, blood pressure categories and period estimates are for your
+    information; an estimate is not birth control. Check with a doctor or other qualified
+    professional before starting a new program or changing a medication, and stop if something
+    hurts.
   </p>
   </section>
 
