@@ -328,7 +328,7 @@
 <main>
   <h1>Privacy policy</h1>
   <p class="lede">Ledger — a workout tracker for iPhone and the web.</p>
-  <p class="updated"><strong>Effective 17 November 2026</strong> (last updated 27 December 2026)</p>
+  <p class="updated"><strong>Effective 17 November 2026</strong> (last updated 29 December 2026)</p>
 
   <details class="toc-inline">
     <summary>On this page</summary>
@@ -379,7 +379,9 @@
     </li>
     <li>
       Food you log stays on your iPhone and in the backups you make. Scanning a barcode asks Open
-      Food Facts about that number and says nothing about you.
+      Food Facts about that number and says nothing about you. Photos of a meal are looked at on
+      your iPhone, and are sent to Apple's Private Cloud Compute only if you turn that on and tap
+      to have a meal looked at.
     </li>
     <li>
       The health log (measurements, progress photos, blood pressure, habits, medication,
@@ -448,7 +450,8 @@
     also save them to Apple Health, and with an account they sync like the rest of it. To
     sign you in, the sign-in service also processes your IP address and device or browser
     details. Exercise photos, the workout you haven't saved yet, and anything Ledger reads
-    from Apple Health are never uploaded, and neither are your food log and your health log. Signing out stops syncing.
+    from Apple Health are never uploaded, and neither are your food log and your health log. Photos of meals are never
+    stored in the cloud. Signing out stops syncing.
   </p>
   <p>
     Nothing else is stored: no contacts and no device identifiers. Routes you track and places
@@ -491,7 +494,9 @@
       stays on your iPhone and Apple Watch: it is not saved in Ledger's own files, is never
       uploaded, and is never used for advertising, marketing or data mining. Ledger never
       writes false data to Health. The calorie figure is an estimate, and Ledger labels it as
-      one in the app and marks it as an estimate in the data it saves to Health.
+      one in the app and marks it as an estimate in the data it saves to Health. What Ledger saved stays in Health until
+      you delete it there, delete that record in Ledger while saving to Health is on, or turn the
+      export off and choose to remove it. Signing out does not remove it.
     </li>
     <li>
       <strong>Food and calories.</strong> The food you log, your own foods, meals and recipes, and what a
@@ -499,7 +504,10 @@
       and, if you say so, that you are pregnant or breastfeeding) stay on your iPhone. They are
       not synced, even with an account. They are in the backup files you make in Ledger and in
       your iPhone's own backup, and are deleted when you erase the food log in Settings or sign
-      out and remove your iPhone's data. The body weight a target uses comes from your body
+      out and remove your iPhone's data. When you correct how much of a food was in a photo of a meal,
+      Ledger remembers your usual amount of that food on your iPhone. It is not synced and not in the
+      backup files you make, only in your iPhone's own backup, and is deleted with the food log. The
+      body weight a target uses comes from your body
       weight log, which syncs with an account like the rest of your log. When you scan or type
       a barcode, Ledger sends that
       number to Open Food Facts to look the product up, and nothing about you; the product found
@@ -514,7 +522,9 @@
       logged there. The watch keeps the tap and the meal's name until your iPhone answers, and for
       a short time after. Foods you choose but have not logged are kept on your iPhone for
       up to a week, until you log or clear them. What you tell Ask Ledger you ate is read on your
-      iPhone and never sent to Private Cloud Compute. Ledger also keeps the result of its weekly check of
+      iPhone and never sent to Private Cloud Compute. Photos of a meal are read on your iPhone too, unless
+      you turn on Send Meal Photos to Private Cloud Compute (see Camera and photos). The calories and
+      nutrients come from Ledger's food list, not from a model, and are estimates. Ledger also keeps the result of its weekly check of
       your target: the weight, average calories and estimated burn it used. This stays on your
       iPhone and in your backups. With Save Food to Health on, the calories and nutrients you log are
       saved to Apple Health; Ledger does not read food from Health.
@@ -564,6 +574,21 @@
       photo you choose, on your iPhone; the picture is not kept or sent. Log from a Photo reads a written workout or a screenshot, and Machine Is
       This? reads a photo of a gym machine, both on your iPhone. You take these photos or choose
       them from your library, and they are not kept.
+      <br />
+      <strong>Photos of a meal.</strong> When you photograph a meal, or choose photos of one, Ledger
+      names the foods with Apple's models on your iPhone. The photos are not kept, unless you save them
+      for later or hand one to Ledger with a shortcut. Then they wait on your iPhone for up to 7 days
+      with your note, the time and, on some iPhones, a depth map of the scene, and without the place.
+      They are not synced and in no backup, and are deleted when you log or delete them, or the next
+      time Ledger opens after 7 days. They leave your iPhone only if you turn on Send Meal Photos to
+      Private Cloud Compute (Settings &gt; Food and Calories), which is off until you do and is
+      explained first. With it on, and only when you tap to have a meal looked at, Ledger sends Apple's
+      Private Cloud Compute one to three photos of that meal, drawn again at 1,024 pixels at most on the
+      long side, with fixed words that ask which foods are in them. Whatever can be seen in a photo goes
+      with it, people and text included. The place, the time, the file name, your note, your logs and
+      your account do not. Apple says Private Cloud Compute uses this data only for your request, does
+      not store it and does not make it available to Apple. Afterwards Ledger holds no
+      copy of what was sent.
     </li>
     <li>
       <strong>Microphone and speech.</strong> Say a Set, Ask Ledger and Add Food turn your
@@ -596,7 +621,8 @@
       the Apple Watch app, what you say or scribble on the watch goes to your iPhone to be read.
       <br />
       <strong>Private Cloud Compute</strong> is optional and off unless you turn it on in
-      Settings, where it is explained first. Then, only when you tap a button that names it,
+      Settings, where it is explained first. Photos of a meal have a switch of their own (see Camera and
+      photos); what follows is about your log. Then, only when you tap a button that names it,
       Ledger sends what that request needs to Apple's Private Cloud Compute: exercise and
       workout type names, dates, durations, distances, calories you logged, counts such as laps
       or jumps, sets, reps, weights and totals; the training words and numbers Ledger picks out
@@ -608,7 +634,7 @@
       in what you type, it does not send the request, but it can miss some, so check the text it
       shows. Apple says Private Cloud Compute uses this data only for your request, does not
       store it and does not make it available to Apple. Ledger keeps no copy on any server. Apple
-      sets a daily limit. Otherwise Ledger sends nothing to any AI service.
+      sets a daily limit. Apart from this and photos of a meal, Ledger sends nothing to any AI service.
     </li>
     <li>
       <strong>Spotlight, Siri, widgets and Live Activities.</strong> Each workout's name, date,
@@ -698,7 +724,7 @@
     <li>
       <strong>Apple</strong> runs the App Store, TestFlight, and the iPhone features Ledger
       uses, such as Siri, Health and Apple Maps (which draws a route's map and receives the
-      area being viewed, not your workout).
+      area being viewed, not your workout), and Private Cloud Compute if you turn it on.
     </li>
   </ul>
   <p>
@@ -742,7 +768,8 @@
     </li>
     <li>
       The log on your device stays until you delete it or the app. Data saved to Apple Health
-      stays in Health; delete it in the Health app. A Google Drive backup stays in your Drive
+      stays in Health, unless you first turn the export off and choose to remove it; you can also
+      delete it in the Health app. A Google Drive backup stays in your Drive
       until you delete it there. To remove Ledger's access to your Google account, go to your
       Google Account's third-party connections.
     </li>
