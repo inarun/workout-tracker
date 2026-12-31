@@ -378,7 +378,8 @@
       Apple Watch. It is never uploaded or used for advertising.
     </li>
     <li>
-      Food you log stays on your iPhone and in the backups you make. Scanning a barcode asks Open
+      Food you log stays on your iPhone and in the backups you make, unless you turn on food sync,
+      which keeps it in your account too. Scanning a barcode asks Open
       Food Facts about that number and says nothing about you. Photos of a meal are looked at on
       your iPhone, and are sent to Apple's Private Cloud Compute only if you turn that on and tap
       to have a meal looked at.
@@ -437,6 +438,9 @@
       details, and app settings.
     </li>
     <li>
+      Your food log, only if you turn on food sync (see Food and calories, under On iPhone).
+    </li>
+    <li>
       Your email address and an account ID. If you use a password, only a hash of it is kept.
     </li>
     <li>
@@ -450,7 +454,8 @@
     also save them to Apple Health, and with an account they sync like the rest of it. To
     sign you in, the sign-in service also processes your IP address and device or browser
     details. Exercise photos, the workout you haven't saved yet, and anything Ledger reads
-    from Apple Health are never uploaded, and neither are your food log and your health log. Photos of meals are never
+    from Apple Health are never uploaded, and neither is your health log. Your food log isn't
+    uploaded unless you turn on food sync. Photos of meals are never
     stored in the cloud. Signing out stops syncing.
   </p>
   <p>
@@ -501,9 +506,18 @@
     <li>
       <strong>Food and calories.</strong> The food you log, your own foods, meals and recipes, and what a
       daily target is worked out from (sex, birth year, height, activity, your goal
-      and, if you say so, that you are pregnant or breastfeeding) stay on your iPhone. They are
-      not synced, even with an account. They are in the backup files you make in Ledger and in
-      your iPhone's own backup, and are deleted when you erase the food log in Settings or sign
+      and, if you say so, that you are pregnant or breastfeeding) stay on your iPhone, unless you
+      turn on Sync Food with Your Account in Settings &gt; Food and Calories. It is off until you
+      turn it on, on each iPhone, and needs an account. With it on, the foods you log and plan, the
+      days you mark complete, your own foods, saved meals and recipes, and your goal (its direction
+      and pace, your own calories, protein and fat, and your choices for the target) are stored in
+      your account and brought to the other iPhones you turn it on for. The barcode of a scanned
+      product is part of the food you log or save, so it goes along. Your sex, birth year, height,
+      activity, pregnancy or breastfeeding, past daily targets and meal photos never sync. Turning
+      it off deletes nothing: your account keeps the food it has until you tap Delete Food from Your
+      Account there, erase the food log on an iPhone that syncs food or has it paused, or delete
+      your account. Your food is also in the backup files you make in Ledger and in your iPhone's
+      own backup, and is deleted from your iPhone when you erase the food log in Settings or sign
       out and remove your iPhone's data. When you correct how much of a food was in a photo of a meal,
       Ledger remembers your usual amount of that food on your iPhone. It is not synced and not in the
       backup files you make, only in your iPhone's own backup, and is deleted with the food log. The
@@ -745,7 +759,9 @@
     cloud when a signed-in device next syncs. When a record is deleted for good, a small
     deletion marker remains so your other devices remove it too. The marker keeps only the
     record's type, its key (an ID, a date, or an exercise or setting name) and when it was
-    deleted and synced, and it stays until you delete your account. After account deletion, Firebase
+    deleted and synced, and it stays until you delete your account. With food sync, the food in
+    your account is kept the same way, also after you turn food sync off, until you delete it or
+    your account; its markers go with it. After account deletion, Firebase
     removes the remaining sign-in data within 180 days and keeps IP addresses for a few
     weeks.
   </p>
@@ -758,7 +774,14 @@
     <li>
       <strong>Delete your account in the app</strong>: Settings &gt; Account &gt; Delete Account
       on iPhone, or Settings &gt; Cloud Sync &gt; Delete account on the web. This deletes all your
-      cloud records and then the account.
+      cloud records and then the account. If you have ever synced food, do it from an up-to-date
+      Ledger on iPhone: a version from before food sync, and the web app, don't know of the food in
+      your account and would leave it behind.
+    </li>
+    <li>
+      <strong>Delete only the food in your account</strong>: Settings &gt; Food and Calories &gt;
+      Delete Food from Your Account, on an iPhone that syncs food or has it paused. The food on your
+      iPhones stays, and stops syncing.
     </li>
     <li>
       When you delete your account on iPhone, Ledger also revokes its Sign in with Apple
